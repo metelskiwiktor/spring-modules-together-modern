@@ -13,7 +13,7 @@ import pl.wiktor.springmodulestogethermodern.model.User;
 import pl.wiktor.springmodulestogethermodern.service.UserService;
 
 @RestController
-@RequestMapping("/api/users")
+@RequestMapping("/api")
 public class UserController {
     private final UserService userService;
 
